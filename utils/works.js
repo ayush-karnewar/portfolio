@@ -2,22 +2,6 @@ const works = {
     heading: 'Experience Timeline',
     experiences: [
         {
-            company: 'Asia University, Taiwan',
-            jobs: [
-                {
-                    role: 'International Summer Research Intern',
-                    duration: 'Jun 2026 – Aug 2026',
-                    current: true,
-                    points: [
-                        'Selected as an International Summer Research Intern at the International Center for AI and Cyber Security Research and Innovations (CCRI), Asia University, Taiwan.',
-                        'Contributing to AI-driven cybersecurity solutions through research on intelligent authentication systems and password security analytics.',
-                        'Working on machine learning-based risk assessment and privacy-preserving security technologies.',
-                        'Collaborating within a global research environment alongside international researchers and faculty.',
-                    ],
-                }
-            ]
-        },
-        {
             company: 'DYPCET',
             jobs: [
                 {
@@ -30,6 +14,35 @@ const works = {
                         'Founder & Lead at ORBIT Space Club - Established space club organizing stargazing events, workshops, and ISRO-IIRS course connections',
                         'Coordinator at T&P Cell DYPCET - Coordinated placement activities for 500+ students',
                         'Client Projects Lead at Prarambh Dev Cell - Led DYP Medical College Simulation Lab website development'
+                    ],
+                }
+            ]
+        },
+        {
+            company: 'Asia University, Taiwan',
+            jobs: [
+                {
+                    role: 'International Summer Research Intern',
+                    duration: 'Jun 2026 – Aug 2026',
+                    points: [
+                        'Selected as an International Summer Research Intern at the International Center for AI and Cyber Security Research and Innovations (CCRI), Asia University, Taiwan.',
+                        'Contributing to AI-driven cybersecurity solutions through research on intelligent authentication systems and password security analytics.',
+                        'Working on machine learning-based risk assessment and privacy-preserving security technologies.',
+                        'Collaborating within a global research environment alongside international researchers and faculty.',
+                    ],
+                }
+            ]
+        },
+        {
+            company: 'SR University',
+            jobs: [
+                {
+                    role: 'AIML Intern',
+                    duration: 'Jul 2026 – Present',
+                    points: [
+                        'Interning as an AI/ML Intern at SR University, Warangal, Telangana.',
+                        'Working on applied machine learning research and development projects.',
+                        'Collaborating with faculty and research teams on cutting-edge AI solutions.',
                     ],
                 }
             ]

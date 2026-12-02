@@ -1,6 +1,9 @@
 @import "./theme.scss";
 
 .ai-outer {
+  position: relative;
+  overflow: hidden;
+
   .ai-outer-container {
     height: 100vh;
 

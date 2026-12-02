@@ -1,6 +1,7 @@
 const projects = {
     heading: `Major Projects`,
     list: [
+        
         {
             image: '/assets/Screenshot 2026-05-30 114013.png',
             label: 'Featured Project',
@@ -8,6 +9,13 @@ const projects = {
             description: 'A civic-tech platform using AI and Computer Vision to detect infrastructure damage — potholes, road cracks, building cracks, bridge defects, and pipeline leaks. Citizens report damage via photo uploads; officials manage reports through a centralized dashboard. Uses YOLOv8, OpenCV, and predictive analytics to assess severity, estimate repair costs, detect fraud, and prioritize maintenance. Features live mapping, automated repair planning, transparency dashboards, and citizen gamification.',
             
             techs: ['React', 'Vite', 'FastAPI', 'YOLOv8', 'OpenCV', 'Leaflet', 'Tailwind CSS', 'JWT']
+        },
+        {
+            image: '/assets/gaia.png',
+            label: 'Featured Project',
+            title: 'GAIA – Agentic Earth-Observation Platform',
+            description: 'GAIA converts natural-language questions about Earth into geospatial investigations. It uses Gemini to understand queries and create investigation plans, fetches real Sentinel-2 satellite data through Copernicus APIs, and processes satellite pixels with Python, Rasterio, and geospatial analysis to detect patterns. Supports vegetation analysis (NDVI), water analysis (NDWI), temporal NDVI change detection, evidence verification, and interactive map-based visualization. Its key principle: AI plans and explains; real satellite data and Python analysis produce the evidence.',
+            techs: ['Python', 'Gemini AI', 'Copernicus APIs', 'Rasterio', 'Geospatial Analysis', 'Sentinel-2']
         },
         {
             image: '/assets/image.png',
@@ -18,6 +26,7 @@ const projects = {
             github: 'https://github.com/Copper369/IDiot',
             techs: ['React.js', 'Canvas WS', 'AI Layout Generation', 'Arduino', 'IoT']
         },
+        
         {
             image: '/assets/Screenshot 2026-04-14 210645.png',
             label: 'Featured Project',
@@ -73,7 +82,21 @@ const projects = {
     miniProjects: {
         heading: 'Hobby Projects',
         list: [
-                        {
+            {
+                title: 'Hodio',
+                subtitle: 'Science Calendar',
+                description: 'Hodio helps you discover the significance of every day through history, science, astronomy, and remarkable human achievements.',
+                image: '/assets/hodio logo.png',
+                request: true,
+            },
+            {
+                title: 'TerminalOS',
+                subtitle: 'Android Custom Launcher',
+                description: 'An Android custom launcher that transforms the smartphone into a futuristic terminal-style interface, powered by ARIA, its AI assistant.',
+                image: '/assets/terminal.jpg',
+                request: true,
+            },
+            {
                 title: 'ICRTET 2026',
                 subtitle: 'Conference Website',
                 description: 'International conference management with live updates and submission tracking',

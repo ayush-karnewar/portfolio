@@ -88,7 +88,12 @@ const ProjectTextSide = (props) => {
     )
 }
 
-const MiniProjectCard = ({ title, subtitle, description, image, index, link }) => {
+const MiniProjectCard = ({ title, subtitle, description, image, index, link, request }) => {
+    const goToContact = () => {
+        const el = document.getElementById('contact')
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    }
+
     return (
         <div 
             className="ai-fancy-card"
@@ -129,7 +134,16 @@ const MiniProjectCard = ({ title, subtitle, description, image, index, link }) =
             </div>
 
             {/* Action Button */}
-            {link && (
+            {request ? (
+                <div className="ai-fancy-action">
+                    <button 
+                        className="ai-fancy-btn"
+                        onClick={goToContact}
+                    >
+                        REQUEST PROJECT
+                    </button>
+                </div>
+            ) : link && (
                 <div className="ai-fancy-action">
                     <button 
                         className="ai-fancy-btn"
