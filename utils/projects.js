@@ -99,7 +99,7 @@ const projects = {
             {
                 title: 'ICRTET 2026',
                 subtitle: 'Conference Website',
-                description: 'International conference management with live updates and submission tracking',
+                description: 'International conference on Recent Trends in Engineering and Technology, DYPCET, management with live updates and submission tracking',
                 image: '/assets/icrtet.png',
                 link: 'https://dypcet.in/ICRTET-2026',
             },
@@ -107,9 +107,9 @@ const projects = {
             {
                 title: 'Court Piece Game',
                 subtitle: 'Multiplayer Game',
-                description: 'A real-time multiplayer implementation of the Indian card game "Mendhi" with stunning UI.',
+                description: 'A real-time multiplayer implementation of the Indian card game "Mendhikot" with stunning UI, game for family & friends, with online game rooms.',
                 image: '/assets/cards.jpg',
-                link: 'https://mendhikot-io.vercel.app/',
+                request: true,
             },
             {
                 title: 'Medical Management App',
