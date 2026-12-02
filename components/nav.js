@@ -91,7 +91,7 @@ function TapeSet({ items, ariaHidden }) {
           </a>
           {i < items.length - 1 && (
             <span style={{ color: "#141414", fontWeight: 700, fontSize: "0.8rem", margin: "0 0.3rem", opacity: 0.5, flexShrink: 0 }}>
-              //
+              {'//'}
             </span>
           )}
         </span>
